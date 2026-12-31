@@ -52,7 +52,7 @@ Many companies take opt-outs by email, and most confirm by email. With a connect
 
 ## Install it
 
-1. Download `data-broker-opt-out.skill` from this repo's Releases page. If there isn't one, download the repo as a ZIP, unzip it, and zip the inner `data-broker-opt-out` folder, the one with `SKILL.md` directly inside.
+1. Download [`data-broker-opt-out.skill`](https://github.com/Lowshur/data-broker-opt-out-skill/releases/latest/download/data-broker-opt-out.skill). If the link doesn't work, download the repo as a ZIP, unzip it, and zip the inner `data-broker-opt-out` folder, the one with `SKILL.md` directly inside.
 2. In Claude Desktop, open **Plugins** in the sidebar.
 3. Select **Add**, then **Upload plugin**, and choose the file.
 4. Check that it's turned on under **Your plugins**.
