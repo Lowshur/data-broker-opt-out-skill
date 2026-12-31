@@ -49,6 +49,10 @@ Name, city and state are used to find the right listings and match records. Ask 
 
 If they pick **Credit and financial**, explain first that these opt-outs mostly cover marketing and prescreened offers, and are separate from credit freezes, disputes and credit reports. Get a clear yes for each company in it.
 
+If they live in **California**, mention DROP once (https://privacy.ca.gov/drop/): a free state service that sends one deletion request to registered data brokers. It's separate from this skill, and the user files it themselves. It doesn't replace this work, because it covers registered brokers only and doesn't show which sites list them.
+
+If they live outside the United States, ask for city and country instead, and say that most of the list is US sites, so there will be fewer to work through.
+
 If the user has a tracker from earlier, go to "Resuming".
 
 ## Step 1. Find the exposure
@@ -127,6 +131,8 @@ Work through the whole list in this order, in batches of about 10:
 
 Go straight from one level to the next. When a level is finished, say so and start the next one; don't wait to be told. The user can stop at any time. Show each batch's requests as you start it, and don't wait for a reply unless something in it needs a yes.
 
+The batch sizes differ by kind of work: about 10 sites per batch, at most five tabs waiting on the user at once, and about 20 emails per send.
+
 If a site has a search, look for the user there before submitting. If they're listed, change it to High and do it next.
 
 For each site:
@@ -186,6 +192,6 @@ Open the user's tracker and work from it alone. If its layout is different from 
 
 ## Finishing
 
-Search the High priority sites again to see whether the listings are gone, once the time each site gave has passed. Give the totals by status and what's still waiting.
+Search the High priority sites again to see whether the listings are gone, once the tracker's "Recheck after" date for each has passed. Give the totals by status and what's still waiting.
 
-Mention that results vary, that data can reappear when a broker collects it again, and that a recheck every few months helps. This isn't legal advice, and a company may decline a request. Then offer the next category.
+Mention that results vary, that data can reappear when a broker collects it again, and that a recheck every few months helps. If the app offers scheduled tasks, offer a recheck in about three months, and set it up only if the user says yes. This isn't legal advice, and a company may decline a request. Then offer the next category.

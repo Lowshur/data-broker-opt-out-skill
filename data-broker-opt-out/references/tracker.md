@@ -25,7 +25,9 @@ Tell the user where it is and that it's private to them unless they share it.
 | Next up | You (the user), Claude, or blank |
 | Blocker | CAPTCHA, site blocked, broken form, needs ID, needs account, bounced email, or blank |
 | Next step | One plain action |
+| Submitted on | The date and time the form or email went out. Follow-up emails quote it |
 | Confirm by | When an emailed link or code expires, if the site says |
+| Recheck after | The date the company said it would be done by. If it gave none, about 45 days after submitting |
 | Result so far | What the site or company said, with any reference number |
 | Covered by | The site whose opt-out covers this one |
 | Opt-out link | The link that worked, and where it came from: the list file or the site itself |
